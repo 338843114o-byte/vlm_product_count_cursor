@@ -1,0 +1,3 @@
+served_model_name: induops-llm
+health_check:
+  base_url: http://127.0.0.1:8000

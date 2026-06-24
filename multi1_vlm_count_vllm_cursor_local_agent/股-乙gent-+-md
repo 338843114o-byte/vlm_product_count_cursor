@@ -1,0 +1,45 @@
+# 本地 Cursor Agent 改动说明
+
+## 推理后端
+
+`inference_backend.py` 继续提供统一推理接口：
+
+- `VllmInferenceBackend`：保留原本地 vLLM 调用。
+- `CursorAgentInferenceBackend`：启动本机 `agent acp`，通过 stdin/stdout 的 ACP JSON-RPC 协议发送提示词和图片。
+
+Cursor 后端不再依赖 `cursor-sdk`，也不再调用 Cloud Agent 的创建、运行或删除接口。
+
+## Agent 生命周期
+
+- 批处理开始前启动一次本机 `agent acp` 进程。
+- 在该进程中创建一次 ACP Session。
+- 所有图片和多轮 Prompt 复用同一进程、同一 Session。
+- 批处理结束后关闭本机子进程。
+- 不调用 Cloud Agent DELETE API。
+
+## 图片传递
+
+图片会读取为 Base64，并作为 ACP `image` content block 直接附加到本轮消息，因此不会依赖 Agent 自行打开图片路径。
+
+## MAX Mode
+
+Session 创建后自动发送一次：
+
+```text
+/max-mode off
+```
+
+若本机 CLI 不支持该命令或明确返回失败，程序会终止，而不是在未知状态下继续批量处理。
+
+## 新增运行元数据
+
+- `cursor_transport: local_acp`
+- `cursor_cli_path`
+- `cursor_max_mode_off_requested`
+- `cursor_agent_id`（ACP Session ID）
+- `cursor_agent_create_count`
+- `cursor_agent_send_count`
+- `cursor_agent_delete_count`
+- `cursor_api_key_source`
+
+API Key 内容不会写入结果。

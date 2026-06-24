@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 环境与密钥
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# 模型权重
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+models/
+
+# 数据及实验输出
+work/
+runs/
+outputs/
+experiment_records/
+datasets/
+data/
+
+# 视频和日志
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store

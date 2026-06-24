@@ -1,0 +1,10 @@
+# Cursor single 模式说明
+
+- single 模式每次只附加当前样本的带框裁剪图。
+- 模型输出自然语言：`实际拿了N个商品。` 与 `依据：……`。
+- 流水线仅在后台提取数量，不改写模型原始回答。
+- 原始回答继续写入单图 JSON 的 `vlm_raw_answer`、`last_raw_output` 和 `last_normalized_text`。
+- 自动实验记录继续保存预测数量、正确性、调用次数、四张规范图片、汇总 JSON 和 Markdown。
+- single 模式每张图只调用一次 Cursor Agent，不执行 JSON 格式修复重发。
+- multi 模式和 vLLM 后端保持原有逻辑。
+- Cursor 后端通过同一个本机 `agent acp` 进程和同一个 ACP Session 连续处理全部图片。

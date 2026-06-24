@@ -1,0 +1,61 @@
+{
+  "source_zip": "video_vlm_product_twostage_exp(1).zip",
+  "num_frame_files": 125,
+  "frame_id_min": 0,
+  "frame_id_max": 130,
+  "note": "frame_ids is the authoritative frame universe; frame numbers may be non-contiguous.",
+  "products": {
+    "product_1": {
+      "name": "袋装_士力架花生夹心巧克力_35g",
+      "barcode_or_id": "69024894",
+      "gt_frames": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        83,
+        84,
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "gt_ranges": [
+        [
+          69,
+          74
+        ],
+        [
+          83,
+          84
+        ],
+        [
+          89,
+          93
+        ]
+      ],
+      "num_gt_frames": 13
+    },
+    "product_2": {
+      "name": "罐装_泰奇八宝粥_370g",
+      "barcode_or_id": "6902613100020",
+      "gt_frames": [
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "gt_ranges": [
+        [
+          90,
+          94
+        ]
+      ],
+      "num_gt_frames": 5
+    }
+  }
+}
