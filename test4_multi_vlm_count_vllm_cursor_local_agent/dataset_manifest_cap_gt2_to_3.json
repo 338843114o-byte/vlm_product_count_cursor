@@ -1,0 +1,1227 @@
+{
+  "orders": [
+    {
+      "order_id": "32251004081779457422690",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225100408/2026-05-22-a6785c676bfeda56cb580fe622f21293_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225100408/2026-05-22-a6785c676bfeda56cb580fe622f21293_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32251145231779446187425",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225114523/2026-05-22-bb5f60fa16c4c6815225d3707089ca6f_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225114523/2026-05-22-bb5f60fa16c4c6815225d3707089ca6f_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321612561779399495616",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161256/2026-05-22-1757fc752f61b2aaf8681b1bdf76442d_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161256/2026-05-22-1757fc752f61b2aaf8681b1bdf76442d_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321619991779089002565",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161999/2026-05-18-37d40fb5067c44c646e6b6ec7fe8bd5b_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161999/2026-05-18-37d40fb5067c44c646e6b6ec7fe8bd5b_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321611291779549993441",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161129/2026-05-23-0e8c1bad024e06bfee337dce7ecd9f8f_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161129/2026-05-23-0e8c1bad024e06bfee337dce7ecd9f8f_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250703771779601785963",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225070377/2026-05-24-75ab4b0748557ea18ee79cdbedb962f8_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225070377/2026-05-24-75ab4b0748557ea18ee79cdbedb962f8_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321611111779446074995",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161111/2026-05-22-01f54e294331a93ada0416a3b9701959_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161111/2026-05-22-01f54e294331a93ada0416a3b9701959_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321610521779439853536",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161052/2026-05-22-3fe266e03729a70c4fcf53c4fb8a4a24_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161052/2026-05-22-3fe266e03729a70c4fcf53c4fb8a4a24_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321612381779601858974",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161238/2026-05-24-fc77d0eca6ddb422bf3ee11e86dd5f9a_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161238/2026-05-24-fc77d0eca6ddb422bf3ee11e86dd5f9a_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32260505031779587558074",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-05-24/3dba83f95b154e32a09fad90caaf6ad0-32260505031779587558074_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-05-24/c76749dc2d4b47f48b38fd8ef3e307d8-32260505031779587558074_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321604471779493947399",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160447/2026-05-23-eace507cf4523a4920dfd73601fe66a6_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160447/2026-05-23-eace507cf4523a4920dfd73601fe66a6_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321613511779508404680",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161351/2026-05-23-d43689e5f3c7b7c20aacafc6bd57d324_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161351/2026-05-23-d43689e5f3c7b7c20aacafc6bd57d324_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321608451779410858950",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160845/2026-05-22-6cb4a5d8bdcdbbe1913bfbfd7920ef60_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160845/2026-05-22-6cb4a5d8bdcdbbe1913bfbfd7920ef60_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321614271779445319372",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161427/2026-05-22-970173c0e22bbccc2bb2f58f567e3b38_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161427/2026-05-22-970173c0e22bbccc2bb2f58f567e3b38_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32251145231779596298566",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225114523/2026-05-24-2249bf8720e033e0b83a5cca389aa895_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225114523/2026-05-24-2249bf8720e033e0b83a5cca389aa895_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321602061779450515753",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160206/2026-05-22-02e41fd617501be659fcbf198e3fef61_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160206/2026-05-22-02e41fd617501be659fcbf198e3fef61_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32250505231779441833476",
+      "video_urls": [
+        "http://weimi24.gz.bcebos.com/fzsTest/3225050523/20260522/32250505231779441833476/_32250505231779441833476_0_0.mp4",
+        "http://weimi24.gz.bcebos.com/fzsTest/3225050523/20260522/32250505231779441833476/_32250505231779441833476_1_0.mp4"
+      ],
+      "ground_truth_count": 0
+    },
+    {
+      "order_id": "32250806051779392148631",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225080605/2026-05-22-652cecff97c2925fe0edc9ff9ca524a7_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225080605/2026-05-22-652cecff97c2925fe0edc9ff9ca524a7_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250508061779318265371",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-d5eacac3af74b4a3df3c98e485780321_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-d5eacac3af74b4a3df3c98e485780321_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250508061779376681544",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-7c9ad64d77579d91ae09da2883930c49_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-7c9ad64d77579d91ae09da2883930c49_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250508061779376936607",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-bc338996c5d4940f9abf5c4069c3cd07_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-bc338996c5d4940f9abf5c4069c3cd07_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "32250508061779377185592",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-6a09b5e469e219221b620d076f269535_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-6a09b5e469e219221b620d076f269535_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250508061779376852355",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-cb7c5497bfe7e0057dc7de9857dc72bf_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-cb7c5497bfe7e0057dc7de9857dc72bf_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "32250508061779305284020",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-2d4ccf92c93a1c50cdfc5e77ab5edf33_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050806/2026-05-21-2d4ccf92c93a1c50cdfc5e77ab5edf33_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "321600921779797212401",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160092/2026-05-26-0755be5af7b16739804bb201d279cd86_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160092/2026-05-26-0755be5af7b16739804bb201d279cd86_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321606641779734468210",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160664/2026-05-26-1e86c6c0068658bba71c39233e4e0994_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160664/2026-05-26-1e86c6c0068658bba71c39233e4e0994_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321608541779754150665",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160854/2026-05-26-eda0257e1861747108acaaf07f4cba4f_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160854/2026-05-26-eda0257e1861747108acaaf07f4cba4f_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "321609891779766646197",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160989/2026-05-26-16b59eb699e87ee5087e81bddc4d4689_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160989/2026-05-26-16b59eb699e87ee5087e81bddc4d4689_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321610521779789017090",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161052/2026-05-26-582f53f1f8eac106281cdd544e5b6dcc_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161052/2026-05-26-582f53f1f8eac106281cdd544e5b6dcc_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "321611601779795629362",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161160/2026-05-26-fd938baa26604cf791b2a9b412c47872_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161160/2026-05-26-fd938baa26604cf791b2a9b412c47872_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "32250505461779765454019",
+      "video_urls": [
+        "http://weimi24.gz.bcebos.com/fzsTest/3225050546/20260526/32250505461779765454019/_32250505461779765454019_0_0.mp4",
+        "http://weimi24.gz.bcebos.com/fzsTest/3225050546/20260526/32250505461779765454019/_32250505461779765454019_1_0.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32260308071779762335459",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030807/2026-05-26/56c5a8f239eb4a22b4b08ff9faf09a71-32260308071779762335459_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030807/2026-05-26/da6036390b0f4cbdb8912c6932fdd003-32260308071779762335459_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "visionpayF4BAEDE4041915716B7CE98E",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161403/2026-05-26-e4deae8739804aa1830f044720ca34d7_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161403/2026-05-26-e4deae8739804aa1830f044720ca34d7_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321612561779689614308",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161256/2026-05-25-f7923dadc76a05672995d1f9521de298_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161256/2026-05-25-f7923dadc76a05672995d1f9521de298_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321606481779672324777",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160648/2026-05-25-42f594be485180f09d80aa0bafa96099_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160648/2026-05-25-42f594be485180f09d80aa0bafa96099_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321614271779682587845",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161427/2026-05-25-ef6594052b31fa5ae01ff58b7643d157_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161427/2026-05-25-ef6594052b31fa5ae01ff58b7643d157_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321612861779678916388",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161286/2026-05-25-eafa5eb374310253202810d957beb1d2_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161286/2026-05-25-eafa5eb374310253202810d957beb1d2_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32250709171779667021820",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225070917/2026-05-25-9f852aac95542bee2dca7d776844b88b_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225070917/2026-05-25-9f852aac95542bee2dca7d776844b88b_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321614271779682591279",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161427/2026-05-25-591b3a63ff76c42eec7c4280f0fec7ed_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161427/2026-05-25-591b3a63ff76c42eec7c4280f0fec7ed_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321608451779696976271",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160845/2026-05-25-5125e128e12b66be93da724a36276802_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160845/2026-05-25-5125e128e12b66be93da724a36276802_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321610771779791235764",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161077/2026-05-26-c1759b5dc259fa5907f9effdc9e9624f_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161077/2026-05-26-c1759b5dc259fa5907f9effdc9e9624f_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32260208041779769481565",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226020804/2026-05-26-031b0351f7cf142ec8031c235356a3fa_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226020804/2026-05-26-031b0351f7cf142ec8031c235356a3fa_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321613341779712545265",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161334/2026-05-25-ed9bb547fab83bc39d4bca4b4eebfc6c_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161334/2026-05-25-ed9bb547fab83bc39d4bca4b4eebfc6c_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321611261779720563722",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161126/2026-05-25-ad18451f4d21c6849ca8a5974369a3d0_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161126/2026-05-25-ad18451f4d21c6849ca8a5974369a3d0_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32260108311779638298269",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226010831/2026-05-24/640579c2f8b64f1ab66f1e45fa956469-32260108311779638298269_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226010831/2026-05-24/e841c75f2d2548128524e53ed66ee85d-32260108311779638298269_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32260505031779714193951",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-05-25/1c2f7275094b4f85b2e5cdde03cbee6e-32260505031779714193951_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-05-25/f3d5eedc5bbc49d783a25a6a08ed34b6-32260505031779714193951_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32260306161779889018874",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030616/2026-05-27-a8d7fb4d51595c32eaa4db6202d7c034_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030616/2026-05-27-a8d7fb4d51595c32eaa4db6202d7c034_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321604191779860369786",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160419/2026-05-27-e0800eaedff54a24ab84751cdd1f3dd8_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160419/2026-05-27-e0800eaedff54a24ab84751cdd1f3dd8_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "321609891779846883815",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160989/2026-05-27-6717655a5eb62726ef1b96a0290a2d81_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160989/2026-05-27-6717655a5eb62726ef1b96a0290a2d81_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250907071779853058919",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225090707/2026-05-27-a6d6fdd4317ae370081a30bd80786dc0_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225090707/2026-05-27-a6d6fdd4317ae370081a30bd80786dc0_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32251145231779892374068",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225114523/2026-05-27-9caf3d12b978824a10b2dce8e5183a30_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225114523/2026-05-27-9caf3d12b978824a10b2dce8e5183a30_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "32260509051779875479284",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050905/2026-05-27/a58c1f0af6c24ca58b04804ed5b18bac-32260509051779875479284_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050905/2026-05-27/61bf2a0d4807490a839fa2284e06d9b0-32260509051779875479284_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "32260306001779876235980",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030600/2026-05-27-d8ccbff63cea0e5241fd314805f68b39_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030600/2026-05-27-d8ccbff63cea0e5241fd314805f68b39_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321609321779882854583",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160932/2026-05-27-977d144cd0d542d48b59dc007fe459ba_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160932/2026-05-27-977d144cd0d542d48b59dc007fe459ba_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32250703101779778443746",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225070310/2026-05-27-4a83a92ecf2fc8b142f48839b28d3cca_main.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321612861779852745008",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161286/$2026-05-27-1813d695357d57a6fad0065bcf7eac87_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161286/$2026-05-27-1813d695357d57a6fad0065bcf7eac87_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321604251779931035042",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160425/2026-05-28-58bb1e72edefe3aaba659626940ab352_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160425/2026-05-28-58bb1e72edefe3aaba659626940ab352_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321605611779857876472",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160561/2026-05-27-36620f01cc280d7eceb71772530ab73e_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160561/2026-05-27-36620f01cc280d7eceb71772530ab73e_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321602961779902057769",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160296/2026-05-28-aeae06ec413c05eb9511675d5aa871ce_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160296/2026-05-28-aeae06ec413c05eb9511675d5aa871ce_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32260505031779855320300",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-05-27/0e6614848bcb4d8781511d9f8c29a8da-32260505031779855320300_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-05-27/0fc074883972424eb344de2174e38213-32260505031779855320300_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321610521779762945843",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161052/2026-05-26-48411bfab35da05ff0ddb0d8b29069bc_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161052/2026-05-26-48411bfab35da05ff0ddb0d8b29069bc_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321611101779850146543",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161110/2026-05-27-56ec490e48667783f877753115aa61b0_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161110/2026-05-27-56ec490e48667783f877753115aa61b0_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321617701779878790666",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161770/2026-05-27-4036e7329fa0415920353a9cbb77261b_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161770/2026-05-27-4036e7329fa0415920353a9cbb77261b_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321604251779879631868",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160425/2026-05-27-3a2cdb4a4caa1aa0dacfea0f70b76c6c_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160425/2026-05-27-3a2cdb4a4caa1aa0dacfea0f70b76c6c_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32260505031779875723560",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-05-27/2f604b869fe64235bf2587f11c26190e-32260505031779875723560_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-05-27/550b5c760015441a8e239cf170413076-32260505031779875723560_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321609321779852895868",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160932/2026-05-27-72cf2059eea5473e8a1fcaf6fa306035_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160932/2026-05-27-72cf2059eea5473e8a1fcaf6fa306035_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "visionpayDE59B910040A156BD647587E",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32162003/2026-05-22-1dfb23e25b27418a93d514f100d2f0c0_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32162003/2026-05-22-1dfb23e25b27418a93d514f100d2f0c0_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321616201780152324624",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161620/2026-05-30-ed9ee30f63c739d9330e4eed812c8bc0_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161620/2026-05-30-ed9ee30f63c739d9330e4eed812c8bc0_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "visionpayDE7E26BB04141570551EC530",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160100/2026-05-26-1f08a7e05968426ebb1e63268c6d8f7c_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160100/2026-05-26-1f08a7e05968426ebb1e63268c6d8f7c_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "32251104031780145287465",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225110403/2026-05-30-00bc59ca9aecd6c164a227bf9e06dc43_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225110403/2026-05-30-00bc59ca9aecd6c164a227bf9e06dc43_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321619771779968571968",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161977/2026-05-28-06553a2253674c8131e62ced733085e4_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161977/2026-05-28-06553a2253674c8131e62ced733085e4_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321613531779852094911",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161353/2026-05-27-57b8110fb871e43681c34bbe188543b9_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161353/2026-05-27-57b8110fb871e43681c34bbe188543b9_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "321604141779998352622",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160414/2026-05-29-0908c6104a2f9e0a25872bd9b353fe09_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160414/2026-05-29-0908c6104a2f9e0a25872bd9b353fe09_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "visionpayDE47D2AD041515700DA1EB18",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32162005/2026-05-25-8c9a4d0d52ef4d3d852cb743881181d2_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32162005/2026-05-25-8c9a4d0d52ef4d3d852cb743881181d2_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32260304451779752454829",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030445/2026-05-26-e4ca13324fc40d64faa73a1f2b1d3106_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030445/2026-05-26-e4ca13324fc40d64faa73a1f2b1d3106_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321602721779929820136",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160272/2026-05-28-cdb0e9bfc1c3c249730298b0b00bb6ad_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160272/2026-05-28-cdb0e9bfc1c3c249730298b0b00bb6ad_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "31251006001780145483529",
+      "video_urls": [
+        "https://zhinengg.oss-cn-shanghai.aliyuncs.com/vi/v8/3125100600/2026-05-30/51b59339865741e59d70dd147b2a7cb5-969ee8dce4020dc73fdd6a17c3a1910f_main.mp4",
+        "https://zhinengg.oss-cn-shanghai.aliyuncs.com/vi/v8/3125100600/2026-05-30/d812d0f857b744b5bd77583c210ee408-969ee8dce4020dc73fdd6a17c3a1910f_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "visionpayF4DB3A8904161575DE55C1AE",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160093/2026-05-30-c11d0fb84fa1415ea773f95b06c05e06_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160093/2026-05-30-c11d0fb84fa1415ea773f95b06c05e06_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "visionpayDE71AE9704161570FE500055",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32162002/2026-05-26-c47970a6e61642628284d2262d9f6d15_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32162002/2026-05-26-c47970a6e61642628284d2262d9f6d15_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321600961780218127497",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160096/2026-05-31-8f5a62314ecfbe26834ae34a25ed508a_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160096/2026-05-31-8f5a62314ecfbe26834ae34a25ed508a_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "31260103971780059995871",
+      "video_urls": [
+        "https://zhinengg.oss-cn-shanghai.aliyuncs.com/vi/v8/3126010397/2026-05-29/1d4bf04e36f4497f8a7473ad20f747f0-31260103971780059995871_main.mp4",
+        "https://zhinengg.oss-cn-shanghai.aliyuncs.com/vi/v8/3126010397/2026-05-29/442a8896fab44fc79e024125d9cfda71-31260103971780059995871_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32260108191779854757381",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226010819/2026-05-27-e5e4c25a8661dd0caf47e9758238e5fb_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226010819/2026-05-27-e5e4c25a8661dd0caf47e9758238e5fb_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250504071779865805214",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050407/2026-05-27-cd1bcd99520a2ec5ad405ca4e8c204ce_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225050407/2026-05-27-cd1bcd99520a2ec5ad405ca4e8c204ce_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "visionpayF4D873C3040C15721D76F3BE",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161413/2026-05-27-96ca6a15d62c427d8b61da422abd00bb_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161413/2026-05-27-96ca6a15d62c427d8b61da422abd00bb_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321614131779703208593",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161413/2026-05-25-e6ffb5b91ecb493ce32b1aad5099db4e_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161413/2026-05-25-e6ffb5b91ecb493ce32b1aad5099db4e_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "31251209001779969590585",
+      "video_urls": [
+        "https://zhinengg.oss-cn-shanghai.aliyuncs.com/vi/v8/3125120900/2026-05-28/f22972cdedac46f9b42687ee8eecd136-7fdd2ba6822e0507deb5925395eb8271_main.mp4",
+        "https://zhinengg.oss-cn-shanghai.aliyuncs.com/vi/v8/3125120900/2026-05-28/d7a04be5ace74c989f05281b19b9cc9f-7fdd2ba6822e0507deb5925395eb8271_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321617701780357901492",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161770/2026-06-02-fa2393af2cf46c0cfd7fcf1ac4159a1a_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161770/2026-06-02-fa2393af2cf46c0cfd7fcf1ac4159a1a_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "31260103751780384275788",
+      "video_urls": [
+        "https://zhinengg.oss-cn-shanghai.aliyuncs.com/vi/v8/3126010375/2026-06-02/c8bbff7674a14428b480efe95e67d0c8-31260103751780384275788_main.mp4",
+        "https://zhinengg.oss-cn-shanghai.aliyuncs.com/vi/v8/3126010375/2026-06-02/9240ed42e4b4437cbde81266c31dd962-31260103751780384275788_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321619081780275104746",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161908/2026-06-01-039ad8b650ec62a948ced59242c22a5c_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161908/2026-06-01-039ad8b650ec62a948ced59242c22a5c_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "31260103751780457405098",
+      "video_urls": [
+        "https://zhinengg.oss-cn-shanghai.aliyuncs.com/vi/v8/3126010375/2026-06-03/09f319f612844427b5882d2ec03e42bc-31260103751780457405098_main.mp4",
+        "https://zhinengg.oss-cn-shanghai.aliyuncs.com/vi/v8/3126010375/2026-06-03/f815629244fd4b429c420ffd7a24abea-31260103751780457405098_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321612711780298123667",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161271/2026-06-01-1e48a36912a2716d688fe58aa1e6654c_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161271/2026-06-01-1e48a36912a2716d688fe58aa1e6654c_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321602961780299932394",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160296/2026-06-01-c86137a5b02b807b920c4888c9fa58ec_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160296/2026-06-01-c86137a5b02b807b920c4888c9fa58ec_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32260505031780296834272",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-06-01/a260eb4f854b4ba899443ae5ac88a934-32260505031780296834272_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-06-01/54dcc65a032e42ad93cecd3fdfa410f7-32260505031780296834272_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32250804041780281285254",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225080404/2026-06-01-243c875cd34492849a2bbfce4e744e8b_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225080404/2026-06-01-243c875cd34492849a2bbfce4e744e8b_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321614061780296749750",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161406/2026-06-01-6df9d2690a5c2d9c69ac418438320faf_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161406/2026-06-01-6df9d2690a5c2d9c69ac418438320faf_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321619081780309285201",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161908/2026-06-01-322d061197f6f3406decec8dcb4e279b_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161908/2026-06-01-322d061197f6f3406decec8dcb4e279b_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321608411780392682090",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160841/$2026-06-02-950a5144611dd92876b2658b364082fa_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160841/2026-06-02-950a5144611dd92876b2658b364082fa_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250908211780375711638",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225090821/2026-06-02-2a6f8c3aec87874f4570b77968584f2d_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225090821/2026-06-02-2a6f8c3aec87874f4570b77968584f2d_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321612161780409592387",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161216/2026-06-02-b98fa698f772a8c1592e19d3a894708c_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161216/2026-06-02-b98fa698f772a8c1592e19d3a894708c_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321612711780401245765",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161271/2026-06-02-5340559b75cc0f3a16ee54a04122c470_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161271/2026-06-02-5340559b75cc0f3a16ee54a04122c470_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321600191780373465841",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160019/2026-06-02-dd7206fa7666e11ec5f0dcc2af82a1eb_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160019/2026-06-02-dd7206fa7666e11ec5f0dcc2af82a1eb_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321610521780068015194",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161052/2026-05-29-d1fe664581186c9974cf9ee7f794ec46_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161052/2026-05-29-d1fe664581186c9974cf9ee7f794ec46_sub.mp4"
+      ],
+      "ground_truth_count": 0
+    },
+    {
+      "order_id": "32260108201780054181644",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226010820/2026-05-29-bea511688f992e9d4629a29da2d12f28_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226010820/2026-05-29-bea511688f992e9d4629a29da2d12f28_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32250908211780026295014",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225090821/2026-05-29-d6db7665fc9ea108f5a423cdf489ef4b_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225090821/2026-05-29-d6db7665fc9ea108f5a423cdf489ef4b_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32260506511779782943724",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050651/2026-05-26-b34b996552b0f90fdd302e2978257ebe_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050651/2026-05-26-b34b996552b0f90fdd302e2978257ebe_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321605731780042594642",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160573/2026-05-29-3413a8d0d49b0fa582507bad4d7b5b28_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160573/2026-05-29-3413a8d0d49b0fa582507bad4d7b5b28_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321605731780040384444",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160573/2026-05-29-13ffb9ba1d22490811f211ba31a12c33_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160573/2026-05-29-13ffb9ba1d22490811f211ba31a12c33_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321612861780045717269",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161286/2026-05-29-154df92c99abe027a96e5595d855b138_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161286/2026-05-29-154df92c99abe027a96e5595d855b138_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321607481780041175196",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160748/2026-05-29-434ec7ff5146f8ed53d3b85bc37b1b64_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160748/2026-05-29-434ec7ff5146f8ed53d3b85bc37b1b64_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321610521780113887729",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161052/2026-05-30-05c89dd42cc5e18b14932ecad737aba4_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161052/2026-05-30-05c89dd42cc5e18b14932ecad737aba4_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250405431780125055345",
+      "video_urls": [
+        "http://weimi24.gz.bcebos.com/fzsTest/3225040543/20260530/32250405431780125055345/_32250405431780125055345_0_0.mp4",
+        "http://weimi24.gz.bcebos.com/fzsTest/3225040543/20260530/32250405431780125055345/_32250405431780125055345_1_0.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32260108171780156480381",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226010817/2026-05-30-dd8a8ccdeb2725370284996681fcb7ef_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226010817/2026-05-30-dd8a8ccdeb2725370284996681fcb7ef_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32251008001780127583673",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225100800/2026-05-30-6a7c7d4a4cec51e0a9a3a047669ed6fe_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225100800/2026-05-30-6a7c7d4a4cec51e0a9a3a047669ed6fe_sub.mp4"
+      ],
+      "ground_truth_count": 0
+    },
+    {
+      "order_id": "321605721780110492175",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160572/2026-05-30-0e0552918e675eefbbd50e44572c60d4_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160572/2026-05-30-0e0552918e675eefbbd50e44572c60d4_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321601011780039970685",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160101/2026-05-29-f8ab34bfc7ce7fa6c1bc2eb722be9077_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160101/2026-05-29-f8ab34bfc7ce7fa6c1bc2eb722be9077_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321606651780112672461",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160665/2026-05-30-ee2b73dc49ae25866400c336eaa40cdc_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160665/2026-05-30-ee2b73dc49ae25866400c336eaa40cdc_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "32260306021780214910233",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030602/2026-05-31-9473d51ca0e38016f64f2616008e1f91_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030602/2026-05-31-9473d51ca0e38016f64f2616008e1f91_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321611731780163622190",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161173/2026-05-31-8f5c601b5183c4d2dd51ec7dd07cb7c7_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161173/2026-05-31-8f5c601b5183c4d2dd51ec7dd07cb7c7_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32260306301780192667010",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030630/2026-05-31-7b089ed5d1d2692779deb4d970cba7be_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030630/2026-05-31-7b089ed5d1d2692779deb4d970cba7be_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32260306021780198772748",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030602/2026-05-31-117c56d1b45a288f12e1a67b2c8b1293_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030602/2026-05-31-117c56d1b45a288f12e1a67b2c8b1293_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321604141780103745951",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160414/2026-05-30-424cb2ed93582e3400aa9b3d3962c2c9_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160414/2026-05-30-424cb2ed93582e3400aa9b3d3962c2c9_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250604061780447025837",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225060406/2026-06-03-4e581c10b349819b06174b5847a90480_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225060406/2026-06-03-4e581c10b349819b06174b5847a90480_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321608411780458720459",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160841/2026-06-03-666e19707e47f1b56d10f5c969d3cd2b_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160841/2026-06-03-666e19707e47f1b56d10f5c969d3cd2b_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32260306301780474001243",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030630/2026-06-03-5822ccbdfd7a2812eb02ec73a4e80eb1_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030630/2026-06-03-5822ccbdfd7a2812eb02ec73a4e80eb1_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321602061780451080470",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160206/2026-06-03-d59e5da3103fb7455b68fa3e31d2a12e_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160206/2026-06-03-d59e5da3103fb7455b68fa3e31d2a12e_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250903511780470812131",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225090351/2026-06-03-08a154e33e70817cdb358c8ed1621461_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225090351/2026-06-03-08a154e33e70817cdb358c8ed1621461_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32251004011780462345579",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225100401/2026-06-03-dd50ddb9023d322aa47b6bcda7ed9848_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225100401/2026-06-03-dd50ddb9023d322aa47b6bcda7ed9848_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32260306301780464776510",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030630/2026-06-03-627c00968a8919ae0652e2b2d1ed0c6b_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226030630/2026-06-03-627c00968a8919ae0652e2b2d1ed0c6b_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321617701780488257908",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161770/2026-06-03-1b1d6421da93179cdb32a8bbe4877d3e_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161770/2026-06-03-1b1d6421da93179cdb32a8bbe4877d3e_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321618751780468521855",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161875/2026-06-03-d7dd28b8911248f3ba5fc23c69ba90cb_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161875/2026-06-03-d7dd28b8911248f3ba5fc23c69ba90cb_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32251109671780495171078",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225110967/2026-06-03-4a54476eef78ae86a5acb8bf9ad77565_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225110967/2026-06-03-4a54476eef78ae86a5acb8bf9ad77565_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321611281780588931093",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161128/2026-06-05-78e023d6e144df87da8a285db4fd3830_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161128/2026-06-05-78e023d6e144df87da8a285db4fd3830_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321604241780569663798",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160424/2026-06-04-7e3966bcfd949462cee3c59eeee549ee_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160424/2026-06-04-7e3966bcfd949462cee3c59eeee549ee_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321614071780448819844",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161407/2026-06-03-6cfc3f7ebf8f8f1bdc60f0f6ed5d4d85_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161407/2026-06-03-6cfc3f7ebf8f8f1bdc60f0f6ed5d4d85_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321607961780459647406",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160796/2026-06-03-c830db5faaeb1a5de4d8bed4196d99f0_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160796/2026-06-03-c830db5faaeb1a5de4d8bed4196d99f0_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321612391780468728653",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161239/2026-06-03-b971a949c7f376b8b61c2fa28df9cb6d_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161239/2026-06-03-b971a949c7f376b8b61c2fa28df9cb6d_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "321616201780497873216",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161620/2026-06-03-619bc630b3af55e291057d83a12af77a_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161620/2026-06-03-619bc630b3af55e291057d83a12af77a_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321603341780453433827",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160334/2026-06-03-3946f197a1a89749fa080510d91d021f_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160334/2026-06-03-3946f197a1a89749fa080510d91d021f_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32250608021780495475259",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225060802/2026-06-03-4179596344b64abf8f6317abb39f4051_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225060802/2026-06-03-4179596344b64abf8f6317abb39f4051_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321613021780455228228",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161302/2026-06-03-ca5d230f96c9d877cc23657c1349c559_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161302/2026-06-03-ca5d230f96c9d877cc23657c1349c559_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321604251780472048906",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160425/2026-06-03-a5c3ecba03aa360233c27d20fa222905_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160425/2026-06-03-a5c3ecba03aa360233c27d20fa222905_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32260108201780495028192",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226010820/2026-06-03-e4db22918ef1b2e84b6197a1c79881c1_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226010820/2026-06-03-e4db22918ef1b2e84b6197a1c79881c1_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32260505031780469270920",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-06-03/f5f3feff936642909e63e4bcc7c686b0-32260505031780469270920_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226050503/2026-06-03/69f8ea0cf3e042b288a01f8267bd41d6-32260505031780469270920_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321618651780480000647",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161865/2026-06-03-83cc9497bfb1e3b4130143e9803df0ae_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161865/2026-06-03-83cc9497bfb1e3b4130143e9803df0ae_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321605171780478099747",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160517/2026-06-03-05b1caf847db02e26902433c071c4de7_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160517/2026-06-03-05b1caf847db02e26902433c071c4de7_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "32250908011780570539677",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225090801/2026-06-04-43488286bc1eb61fb7b149a2390d699c_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3225090801/2026-06-04-43488286bc1eb61fb7b149a2390d699c_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "321600731780541087570",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160073/2026-06-04-ffa572c6989fdded40d08ce2066879a9_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160073/2026-06-04-ffa572c6989fdded40d08ce2066879a9_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "visionpayF4DA1302040B157CE418B013",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160119/2026-06-04-d158c447bbe7441cb13b7a22290dd5cc_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160119/2026-06-04-d158c447bbe7441cb13b7a22290dd5cc_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321612441780514473179",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161244/2026-06-04-667ad337b4fe44b292cf062fc7e2e889_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161244/2026-06-04-667ad337b4fe44b292cf062fc7e2e889_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "321610181780579632036",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161018/2026-06-04-0f4d8fe13cf7cdb76356ad42b3d9de5c_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32161018/2026-06-04-0f4d8fe13cf7cdb76356ad42b3d9de5c_sub.mp4"
+      ],
+      "ground_truth_count": 0
+    },
+    {
+      "order_id": "visionpayDE7FA6EA0414157CF44B33E9",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160131/2026-06-04-0275cc329af949f0985d54523c1e3468_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160131/2026-06-04-0275cc329af949f0985d54523c1e3468_sub.mp4"
+      ],
+      "ground_truth_count": 3
+    },
+    {
+      "order_id": "321608521780551234596",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160852/2026-06-04-34f74fd9f969e4cab4be3e9668db0a4c_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/32160852/2026-06-04-34f74fd9f969e4cab4be3e9668db0a4c_sub.mp4"
+      ],
+      "ground_truth_count": 2
+    },
+    {
+      "order_id": "32260117011780560579218",
+      "video_urls": [
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226011701/2026-06-04-be561c9f6ae8403498561b96c2d6c469_main.mp4",
+        "https://weimi24.cdn.bcebos.com/vi/v8/3226011701/2026-06-04-be561c9f6ae8403498561b96c2d6c469_sub.mp4"
+      ],
+      "ground_truth_count": 1
+    }
+  ]
+}

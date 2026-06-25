@@ -1,0 +1,17 @@
+{
+  "orders": [
+    {
+      "order_id": "ORDER_000001",
+      "video_urls": [
+        "https://example.com/main.mp4",
+        "https://example.com/sub.mp4"
+      ],
+      "ground_truth_count": 1
+    },
+    {
+      "order_id": "ORDER_000002",
+      "video_urls": [],
+      "ground_truth_count": 3
+    }
+  ]
+}
